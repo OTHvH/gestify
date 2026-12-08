@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pkl
+*.pt
+*.task
+.DS_Store

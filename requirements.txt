@@ -1,0 +1,6 @@
+mediapipe==0.10.31
+opencv-contrib-python==4.11.0.86
+PyQt6==6.9.1
+ewmh==0.1.6
+python-xlib==0.33
+numpy>=1.26,<3

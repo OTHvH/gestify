@@ -1,0 +1,14 @@
+[
+  {"name":"next workspace","action":"switch_workspace","action_params":{"direction":"next"},"hand":"right","description":"Swipe open hand to the right","icon":"→","frames":["OPEN","OPEN","OPEN"]},
+  {"name":"last workspace","action":"switch_workspace","action_params":{"direction":"prev"},"hand":"left","description":"Swipe open hand to the left","icon":"←","frames":["OPEN","OPEN","OPEN"]},
+  {"name":"workspace 1","action":"switch_workspace","action_params":{"workspace":1},"hand":"right","description":"Hold up 1 finger","icon":"①","frames":["POINT"]},
+  {"name":"workspace 2","action":"switch_workspace","action_params":{"workspace":2},"hand":"right","description":"Hold up 2 fingers","icon":"②","frames":["NUMBER_2"]},
+  {"name":"workspace 3","action":"switch_workspace","action_params":{"workspace":3},"hand":"right","description":"Hold up 3 fingers","icon":"③","frames":["NUMBER_3"]},
+  {"name":"workspace 4","action":"switch_workspace","action_params":{"workspace":4},"hand":"right","description":"Hold up 4 fingers","icon":"④","frames":["NUMBER_4"]},
+  {"name":"hide windows","action":"hide_windows","action_params":{},"hand":"both","description":"Make two fists","icon":"⊠","frames":["FIST","FIST"]},
+  {"name":"window top left","action":"window_position","action_params":{"position":"top_left"},"hand":"right","description":"Point up-left diagonally","icon":"↖","frames":["POINT","POINT"]},
+  {"name":"window bottom left","action":"window_position","action_params":{"position":"bottom_left"},"hand":"right","description":"Point down-left diagonally","icon":"↙","frames":["POINT","POINT"]},
+  {"name":"window bigger","action":"window_bigger","action_params":{},"hand":"right","description":"Spread fingers open wide","icon":"⤢","frames":["FIST","OPEN"]},
+  {"name":"window smaller","action":"window_smaller","action_params":{},"hand":"right","description":"Close fingers into fist","icon":"⤡","frames":["OPEN","FIST"]},
+  {"name":"drag","action":"realtime_drag","action_params":{},"hand":"right","description":"Pinch thumb and index to grab and drag","icon":"✥","frames":["PINCH","PINCH","PINCH"]}
+]
